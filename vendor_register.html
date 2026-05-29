@@ -1,0 +1,34 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vendor Registration - YummYatra</title>
+    <link rel="stylesheet" href="vendor_register.css">
+</head>
+<body>
+    <header>
+        <h1>YummYatra Vendor Registration</h1>
+    </header>
+
+    <main>
+        <form action="vendor_register.php" method="POST" id="vendorRegisterForm">
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="restaurant_name">Restaurant Name:</label>
+            <input type="text" id="restaurant_name" name="restaurant_name" required>
+            <label for="email">Banasthali Email:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+            <button type="submit">Register</button>
+        </form>
+        <p>Already have an account? <a href="vendor_login.html">Login here</a></p>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 YummYatra</p>
+    </footer>
+    <script src="vendor_script.js"></script>
+</body>
+</html>

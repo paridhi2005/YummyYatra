@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="sign_up.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+</head>
+<body>
+    <div class="header">
+        <a href="homepage.php" class="toHome logo">
+            <h2 style="font-family:cursive;">YUMMY YATRA</h2>
+        </a>
+        <div class="find-bar">
+            <input type="text" placeholder="Find Pizza, Burger and many more...">
+            <button class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+        <div class="auth-buttons">
+            <a href="vendorhome.html" class="sell-btn">Partner with us</a>
+            <a href="login.php" class="login">Sign In</a>
+        </div>
+    </div>
+    <div class="container">
+        <div class="signup-box">
+            <h2>Sign Up</h2>
+
+            <!-- Sign Up Form -->
+            <form action="sign_up.php" method="post" id="signupForm">
+                <!-- First Name Field -->
+                <div class="input-box">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" name="firstname" placeholder="First Name" required>
+                    <p class="error-message" style="color: red;"></p>
+                </div>
+
+                <!-- Last Name Field -->
+                <div class="input-box">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" name="lastname" placeholder="Last Name" required>
+                    <p class="error-message" style="color: red;"></p>
+                </div>
+
+                <!-- Email Field -->
+                <div class="input-box">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email" name="email" placeholder="Email" required>
+                    <p class="error-message" style="color: red;"></p>
+                </div>
+
+                <!-- Password Field -->
+                <div class="input-box">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" id="password" name="password" placeholder="Password" required>
+                  <!--  <i class="fa-solid fa-eye-slash toggle-password" id="togglePassword" style="cursor: pointer;"></i>-->
+                    <p class="error-message" style="color: red;"></p>
+                </div>
+
+                <!-- Confirm Password Field -->
+                <div class="input-box">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" name="confirm_password" placeholder="Confirm Password" required>
+                    <p class="error-message" style="color: red;"></p>
+                </div>
+
+                <!-- Address Field -->
+                <div class="input-box">
+                    <i class="fa-solid fa-map-marker-alt"></i>
+                    <input type="text" name="address" placeholder="Address" required>
+                    <p class="error-message" style="color: red;"></p>
+                </div>
+
+                <!-- Sign Up Button -->
+                <button type="submit" class="signup-btn">Sign Up</button>
+
+                <!-- Already have an account? Link to Sign In -->
+                <div class="footer-links">
+                    <p>Already have an account? <a href="login.php">Sign In</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+    <div id="messageBox" class="message-box" style="display: none;">
+        <p id="messageText"></p>
+        <button id="closeMessage">Close</button>
+    </div>
+   <!--- <script src="sign_up.js"></script>-->
+</body>
+</html>

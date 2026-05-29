@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yummy Yatra</title>
+    <link rel="stylesheet" href="homepage.css"> <!-- CSS -->
+    <script defer src="homepage.js"></script> <!-- JavaScript -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <p id="announcement-text">Welcome to Yummy Yatra! Discover delicious food from top restaurants.</p>
+    </div>
+
+    <!-- Header with Navigation -->
+    <div class="header">
+        <div class="logo">
+            <h3 style="font-family: Times New Roman;">YUMMY YATRA</h3>
+        </div>
+
+        <div class="find-bar">
+            <input type="text" placeholder="Find Pizza, Burger and more...">
+            <button class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+
+        <div class="auth-buttons">
+            <div class="join-dropdown">
+                <button class="join-btn">JOIN US</button>
+                <div class="dropdown-content">
+                    <a href="customer_signup.html">As Customer</a>
+                    <a href="vendor_signup.html">As Vendor</a>
+                </div>
+            </div>
+            <button class="profile-btn"><i class="fa-solid fa-user"></i></button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <div class="slider">
+            <img class="slide active" src="images/img1.jpg">
+            <img class="slide" src="images/img2.jpg">
+            <img class="slide" src="images/img3.jpg">
+            <img class="slide active" src="images/img1.jpg">
+            <img class="slide" src="images/img2.jpg">
+            <img class="slide" src="images/img3.jpg">
+        </div>
+    </div>
+
+    <!-- Popular Restaurants -->
+    <div class="popular-restaurants">
+        <h2>Popular Restaurants</h2>
+        <div class="restaurant-list">
+            <button class="restaurant-btn" onclick="openMenu('aggarwal')">Aggarwal</button>
+            <button class="restaurant-btn" onclick="openMenu('annapurna')">Annapurna</button>
+            <button class="restaurant-btn" onclick="openMenu('desi-zayaka')">Desi Zayaka</button>
+            <button class="restaurant-btn" onclick="openMenu('fun-frolic')">Fun N Frolic</button>
+            <button class="restaurant-btn" onclick="openMenu('mukteshwari')">Mukteshwari</button>
+            <button class="restaurant-btn" onclick="openMenu('spicy-bites')">Spicy Bites</button>
+        </div>
+    </div>
+
+    <!-- Random Menu Items -->
+    <div class="random-menu">
+        <h2>Today's Special</h2>
+        <div class="menu-items">
+            <div class="menu-item"><img src="food1.jpg"><p>Burger</p></div>
+            <div class="menu-item"><img src="food2.jpg"><p>Pizza</p></div>
+        </div>
+        <button class="view-all">View All</button>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>&copy; 2024 Yummy Yatra. All Rights Reserved.</p>
+        <p>Terms & Conditions | Privacy Policy | Contact Us</p>
+    </div>
+
+</body>
+</html>

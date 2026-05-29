@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - YummYatra</title>
+    <link rel="stylesheet" href="logincustomer.css">
+    
+    <!-- Load Google API and Authentication Library -->
+    <script src="https://apis.google.com/js/api.js"></script>
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+    <header>
+        <h1>YummYatra Login</h1>
+    </header>
+    <main>
+        <form id="loginForm" novalidate>
+            <label for="email">Banasthali Email:</label>
+            <input type="email" id="email" name="email" required placeholder="Enter your Banasthali email">
+            
+            <button type="button" id="sendOtp">Send OTP</button>
+            
+            <label for="otp">Enter OTP:</label>
+            <input type="text" id="otp" name="otp" required placeholder="Enter received OTP">
+            
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required placeholder="Enter your password">
+            
+            <button type="submit">Login</button>
+        </form>
+
+        <!-- Google Sign-In Button -->
+        <button id="googleSignIn">Sign in with Google</button>
+
+        <p>Don't have an account? <a href="register.html">Register here</a></p>
+        <button onclick="location.href='homepage2.html'" class="home-button">Return to Home</button>
+    </main>
+    <footer>
+        <p>&copy; 2024 YummYatra. All rights reserved.</p>
+    </footer>
+
+    <!-- Google Sign-In Script -->
+    <script>
+        function handleGoogleSignIn() {
+            gapi.auth2.getAuthInstance().signIn().then(user => {
+                console.log("User signed in:", user.getBasicProfile().getEmail());
+                alert("Signed in successfully!");
+            }).catch(error => {
+                console.error("Sign-in error:", error);
+            });
+        }
+
+        document.addEventListener("DOMContentLoaded", function() {
+            document.getElementById("googleSignIn").addEventListener("click", handleGoogleSignIn);
+        });
+    </script>
+
+    <script src="logincustomer.js"></script>
+</body>
+</html>

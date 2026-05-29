@@ -1,0 +1,13 @@
+
+
+CREATE TABLE view_order (
+    id INT(11) AUTO_INCREMENT PRIMARY KEY,
+    user_id INT(11) NOT NULL,
+    food_item_id INT(11) NOT NULL,
+    quantity INT(11) NOT NULL,
+    vendor_id INT(11) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (user_id) REFERENCES users(id), -- Assuming you have a users table
+    FOREIGN KEY (food_item_id) REFERENCES food_items(id), -- Assuming you have a food_items table
+    FOREIGN KEY (vendor_id) REFERENCES vendors(id) -- Assuming you have a vendors table
+);

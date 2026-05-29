@@ -1,0 +1,233 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+   
+    color: #FFFFFC;
+    width: 100%;
+    height: 100%;
+}
+
+.announcement-bar {
+    width: 100%;
+    background-color: #FF3F00;
+    color: #FFFFFC;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 18px;
+    font-weight: bold;
+    position: relative;
+    overflow: hidden;
+    height: 30px;
+}
+
+#announcement-text {
+    position: absolute;
+    width: 100%;
+    animation: slide-in 0.5s ease-in-out;
+    color: #FFFFFC;
+}
+
+@keyframes slide-in {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slide-out {
+    from {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    to {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+}
+
+/* ---------- START OF HEADER SECTION ------------------- */
+.header {
+    background-color: #000000;
+    padding: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 8vh;
+    width: 100%;
+}
+
+.logo {
+    height: 90%;
+    width: 15%;
+    border: none;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo_image {
+    height: 100%;
+    width: 60%;
+    background-image: url("../other_items/logo.png");
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    border: 0.2rem solid #FF7F11;
+}
+
+.toHome {
+    height: 100%;
+    width: 35%;
+    text-decoration: none;
+    color: #FFFFFC;
+    padding-bottom: 10px;
+}
+
+.logo_image:hover {
+    border-color: #FF3F00;
+}
+
+.toHome:hover {
+    color: #FF7F11;
+}
+
+.header .find-bar {
+    height: 85%;
+    width: 70%;
+    display: flex;
+    background-color: #BEB7A4;
+    border: none;
+    align-items: center;
+    border-radius: 5px;
+    margin-right: 40px;
+}
+
+.header .find-bar input[type="text"] {
+    height: 90%;
+    width: 90%;
+    padding: 0.1rem;
+    border: none;
+    border-radius: 5px;
+    background-color: #FFFFFC;
+}
+
+.header .find-bar input:hover {
+    background-color: rgba(255, 255, 252, 0.9);
+}
+
+.search-icon {
+    height: 100%;
+    width: 10%;
+    border: none;
+    border-radius: 5px;
+    background-color: #FF7F11;
+    color: #000000;
+    cursor: pointer;
+}
+
+.search-icon:active {
+    background-color: #FF3F00;
+}
+
+/* box 3 */
+.auth-buttons {
+    height: 90%;
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-right: 1rem;
+}
+
+.login {
+    height: 85%;
+    width: 45%;
+    padding: 0.1rem 0.2rem;
+    color: #FFFFFC;
+    text-align: center;
+	justify-content:center;
+    text-decoration: none;
+}
+
+.auth-buttons .login:hover {
+    border: 1px solid #FF7F11;
+}
+
+.sell-btn {
+    height: 85%;
+    width: 45%;
+    background-color: #FF6600;
+    padding: 0.1rem 0.2rem;
+    color: #FFFFFC;
+    text-decoration: none;
+    border: 1px solid #FF7F11;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.auth-buttons .sell-btn:hover {
+    background-color: #FF7F11;
+    color: #000000;
+}
+
+/* HERO SECTION */
+.hero {
+    width: 100%;
+    height: 50%;
+}
+
+img {
+    width: 100%;
+    height: 250%;
+}
+
+h2 {
+    text-align: center;
+    color: #FF7F11;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #ffffc;
+    box-shadow: 0 2px 5px rgba(255, 255, 255, 0.1);
+    color: #000000;
+}
+
+th, td {
+    border: 1px solid #dddddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #FF7F11;
+    color: #000000;
+}
+
+tr:hover {
+    background-color: #beb7a4;
+}
+
+img {
+    max-width: 100px;
+    height: auto;
+}
+
+.actions a {
+    margin-right: 10px;
+    text-decoration: none;
+    color: #FF3F00;
+}
+
+.actions a:hover {
+    text-decoration: underline;
+    color: #000000;
+}

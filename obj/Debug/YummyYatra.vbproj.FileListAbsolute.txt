@@ -1,0 +1,14 @@
+D:\YummyYatra\YummyYatra\bin\YummyYatra.dll.config
+D:\YummyYatra\YummyYatra\bin\YummyYatra.dll
+D:\YummyYatra\YummyYatra\bin\YummyYatra.pdb
+D:\YummyYatra\YummyYatra\bin\YummyYatra.xml
+D:\YummyYatra\YummyYatra\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\YummyYatra\YummyYatra\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\YummyYatra\YummyYatra\obj\Debug\YummyYatra.vbproj.AssemblyReference.cache
+D:\YummyYatra\YummyYatra\obj\Debug\YummyYatra.Resources.resources
+D:\YummyYatra\YummyYatra\obj\Debug\YummyYatra.vbproj.GenerateResource.cache
+D:\YummyYatra\YummyYatra\obj\Debug\YummyYatra.vbproj.CoreCompileInputs.cache
+D:\YummyYatra\YummyYatra\obj\Debug\YummyYatra.vbproj.CopyComplete
+D:\YummyYatra\YummyYatra\obj\Debug\YummyYatra.dll
+D:\YummyYatra\YummyYatra\obj\Debug\YummyYatra.xml
+D:\YummyYatra\YummyYatra\obj\Debug\YummyYatra.pdb

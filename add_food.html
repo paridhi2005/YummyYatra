@@ -1,0 +1,78 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Food Items - YummYatra</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        h1 {
+            background-color: black;
+            color: #fb8c00;
+            height: 40px;
+        }
+
+        header {
+            background: #ff5722;
+            color: #fb8c00;
+            padding: 10px 0;
+            text-align: center;
+            position: relative; /* Added for positioning the nav */
+        }
+        a:hover {
+        color:yellow;
+        }
+        .container {
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color:black;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        button {
+            background-color: #ff5722;
+        }
+            button:hover {
+                background-color: #fb8c00;
+                ;
+            }
+    </style>
+</head>
+<body>
+    <header>
+        <div><h1><a href="vendor_dashboard.php">YummyYatra</a></h1></div>
+    </header>
+
+    <div class="container">
+        <form action="add_food_item.php" method="POST" enctype="multipart/form-data">
+            <label for="name">Food Item Name:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="description">Description:</label>
+            <textarea id="description" name="description" required></textarea>
+            <label for="price">Price:</label>
+            <input type="number" id="price" name="price" step="0.01" required>
+            <label for="category">Category:</label>
+            <select id="category" name="category" required>
+                <option value="">Select a Category</option>
+                <option value="rolls">Rolls</option>
+                <option value="snacks">Snacks</option>
+                <option value="chinese">Chinese</option>
+                <option value="macaroni">Macaroni</option>
+                <option value="pasta">Pasta</option>
+                <option value="rice">Rice</option>
+                <option value="south_indian">South Indian</option>
+                <option value="pizza">Pizza</option>
+                <option value="beverage">Beverage</option>
+                <option value="dessert">Dessert</option>
+                <option value="thali">Thali</option>
+                <option value="vegetable">Vegetables</option>
+                <option value="chapati">Chapati</option>
+            </select>
+            <label for="image">Image:</label>
+            <input type="file" id="image" name="image" accept="image/*" required>
+            <button type="submit">Add Food Item</button>
+        </form>
+        </div>
+</body>
+</html>

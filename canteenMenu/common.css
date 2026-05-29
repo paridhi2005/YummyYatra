@@ -1,0 +1,300 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+	height:100%;
+}
+
+.announcement-bar {
+    width: 100%;
+    background-color: #ff3f00;
+    color: #fffffc;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 18px;
+    font-weight: bold;
+    position: relative;
+    overflow: hidden;
+    height: 30px;
+
+}
+
+#announcement-text {
+    position: absolute;
+    width: 100%;
+    animation: slide-in 0.5s ease-in-out;
+    color: #fffffc;
+}
+
+@keyframes slide-in {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slide-out {
+    from {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    to {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+}
+
+
+
+/* ---------- START OF HEADER SECTION------------------- */
+.header {
+    background-color: black;
+    /* background-color: #f4f4f4; */
+    padding: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 8vh;
+    width: 100%;
+}
+/* box 1 */
+.logo {
+    height: 90%;
+    width: 15%;
+    border: none;
+    overflow: hidden;
+    display: flex;
+    justify-content: center; /* Center the logo horizontally */
+    align-items: center;
+    /* border: 1px solid red; */
+}
+
+.logo_image {
+    height: 100%;
+    width: 60%;
+    background-image: url("../other_items/logo.png");
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    border: 0.2rem solid #003580;
+    /* border: 1px solid red; */
+}
+
+.toHome {
+    height: 100%;
+    width: 35%;
+    text-decoration: none;
+    color: #ddd;
+    padding-bottom: 10px;
+    /* border: 1px solid red; */
+}
+
+.logo_image:hover {
+    border: 0.2rem solid #ffe70f;
+}
+
+.toHome:hover {
+    color: #ffe70f;
+}
+
+/* box 2 */
+.location-search {
+    height: 90%;
+    width: 45%;
+    display: flex;
+    align-items: center;
+    /* align-items: left; */
+    justify-content: space-evenly;
+    /* border: 0.05rem solid white;  */
+    /* margin-left: 0rem; */
+}
+/* .header .location1 {
+    width: 20%;
+    height: 85%;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.1rem;
+    border: 1px solid white;
+    background-color: white;
+    border-radius: 5px;
+} */
+/* .header .location-search .location1 i {
+    width: 20%;
+    height:100%;
+    text-align: center;
+    vertical-align: center;
+    font-size: 1.4rem;
+    padding: 0 0.5rem;
+    padding-top: 1rem;
+    margin-bottom: 0.04rem;
+} */
+/* .header .location-search .location1 select {
+    width: 80%;
+    height: 100%;
+    padding: 0.1rem;
+    border: none;
+    border-radius: 5px;
+   
+}
+.header .location-search .location1 select:hover {
+    border: 0.2em solid gray;
+} */
+
+.header .find-bar {
+    height: 85%;
+    width: 70%;
+    display: flex;
+    background-color: white;
+    border: 1px solid white;
+    align-items: center;
+    border-radius: 5px;
+    margin-right:40px;
+}
+
+    .header .find-bar input[type="text"] {
+        height: 90%;
+        width: 90%;
+        padding: 0.1rem;
+        border: 1px solid white;
+        border-radius: 5px;
+    }
+
+    .header .find-bar input:hover {
+        border: rgb(128, 128, 128);
+        background-color: rgba(128, 128, 128,0.2);
+    }
+
+.search-icon {
+    height: 100%;
+    width: 10%;
+    border: none;
+    border-radius: 5px;
+    padding: 0.1rem;
+    background-color: #3478d6;
+    align-content: center;
+    /* text-align: center; */
+}
+
+    .search-icon:active {
+        background-color: #ffe70f;
+    }
+
+/* box 3 */
+.auth-buttons {
+    height: 90%;
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-right: 1rem;
+    /* border: 1px solid wheat; */
+}
+
+.login {
+    height: 85%;
+    width: 45%;
+    padding: 0.1rem 0.2rem;
+    color: white;
+    align-content: center; /* vertical align */
+    text-align: center; /* horzontal align */
+    text-decoration: none;
+    /* border: 1px solid beige; */
+}
+
+.auth-buttons .login:hover {
+    border: 0.1em solid #ffe70f;
+}
+
+/* .auth-buttons a {
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 1px solid #000;
+    border-radius: 5px;
+    background-color: #f0f0f0;
+    color: #000;
+} */
+/* .logout-btn {
+    background-color: #ff4d4d;
+    color: white;
+} */
+/* .logout{
+    display: none;
+} */
+.sell-btn {
+    height: 85%;
+    width: 45%;
+    align-content: center;
+    background-color: #ff6600;
+    padding: 0.1rem 0.2rem;
+    color: white;
+    text-decoration: none;
+    border: 1px solid black;
+    border-radius: 5px;
+    text-align: center;
+    /* font-weight: bold; */
+}
+
+.auth-buttons .sell-btn:hover {
+    background-color: #ffe70f;
+    color: #ff6600;
+}
+/* HERO SECTION */
+.hero {
+    width: 100%;
+    height: 50%;
+}
+
+img{
+	width:100%;
+	height:250%;
+}
+body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #007bff;
+            color: white;
+        }
+        tr:hover {
+            background-color: #f1f1f1;
+        }
+        img {
+            max-width: 100px;
+            height: auto;
+        }
+        .actions a {
+            margin-right: 10px;
+            text-decoration: none;
+            color: #007bff;
+        }
+        .actions a:hover {
+            text-decoration: underline;
+        }
+

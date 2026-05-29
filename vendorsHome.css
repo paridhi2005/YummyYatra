@@ -1,0 +1,328 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+.header {
+    background-color: black;
+    /* background-color: #f4f4f4; */
+    padding: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 8vh;
+    width: 99%;
+}
+/* box 1 */
+.logo {
+    height: 90%;
+    width: 15%;
+    border: none;
+    overflow: hidden;
+    display: flex;
+    justify-content: center; /* Center the logo horizontally */
+    align-items: center;
+    /* border: 1px solid red; */
+}
+
+.logo_image {
+    height: 100%;
+    width: 60%;
+    background-image: url("../other_items/logo.png");
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    border: 0.2rem solid #003580;
+    /* border: 1px solid red; */
+}
+
+.toHome {
+    height: 100%;
+    width: 35%;
+    text-decoration: none;
+    color: #ddd;
+    padding-bottom: 10px;
+    /* border: 1px solid red; */
+}
+
+.logo_image:hover {
+    border: 0.2rem solid #ffe70f;
+}
+
+.toHome:hover {
+    color: #ffe70f;
+}
+/* box 3 */
+.auth-buttons {
+    height: 90%;
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-right: 1rem;
+    /* border: 1px solid wheat; */
+}
+
+.login {
+    height: 85%;
+    width: 45%;
+    padding: 0.1rem 0.2rem;
+    color: white;
+    align-content: center; /* vertical align */
+    text-align: center; /* horzontal align */
+    text-decoration: none;
+    /* border: 1px solid beige; */
+}
+
+.auth-buttons .login:hover {
+    border: 0.1em solid #ffe70f;
+}
+
+/* .auth-buttons a {
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 1px solid #000;
+    border-radius: 5px;
+    background-color: #f0f0f0;
+    color: #000;
+} */
+/* .logout-btn {
+    background-color: #ff4d4d;
+    color: white;
+} */
+/* .logout{
+    display: none;
+} */
+.sell-btn {
+    height: 85%;
+    width: 45%;
+    align-content: center;
+    background-color: #ff6600;
+    padding: 0.1rem 0.2rem;
+    color: white;
+    text-decoration: none;
+    border: 1px solid black;
+    border-radius: 5px;
+    text-align: center;
+    /* font-weight: bold; */
+}
+
+.auth-buttons .sell-btn:hover {
+    background-color: #ffe70f;
+    color: #ff6600;
+}
+/* HERO SECTION */
+.hero {
+    width: 99%;
+    height: 40vh;
+    position: relative;
+    margin-bottom: 0.2rem;
+    overflow: hidden;
+    padding: 8px;
+}
+
+.slider {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.slider img {
+    width: 100%;
+    height: 100%;
+    object-fit:fill;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+/* Terms and Conditions Box */
+.terms-container {
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 2px solid #ff6600;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.terms-container h2 {
+    color: #ff6600;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.terms-container p {
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.terms-container ul {
+    text-align: left;
+    margin: 10px auto;
+    padding: 0;
+    width: 70%;
+}
+
+.terms-container ul li {
+    font-size: 1rem;
+    margin-bottom: 8px;
+    color: #555;
+}
+
+/* footer section  */
+
+
+/* Footer Section */
+.footer-about {
+    width: 98%;
+    text-align: center;
+    padding: 15px;
+    background-color: #222;
+    color: white;
+}
+
+.footer-about h3 {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.footer-about p {
+    font-size: 1.2rem;
+    max-width: 80%;
+    margin: 0 auto;
+}
+
+/* Footer Container */
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    flex-wrap: wrap;
+    background-color: #333;
+    color: white;
+    padding: 20px;
+}
+
+.footer-links,
+.footer-contact {
+    flex: 1;
+    min-width: 250px;
+    padding: 10px;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #ff6600;
+}
+
+.Q-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-links .Q-links a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+.footer-links .Q-links a:hover {
+    color: #ff6600;
+}
+
+.footer-contact p {
+    font-size: 1rem;
+    margin: 5px 0;
+}
+
+.footer-contact p i {
+    margin-right: 8px;
+    color: #ff6600;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    text-align: center;
+    padding: 10px;
+    background-color: #222;
+    color: #ddd;
+    font-size: 0.9rem;
+}
+
+/* end of footer section  */
+* added media query for proper adjustments on smaller screen  */
+
+
+@media (max-width: 768px) {
+    /* Adjusting categories container */
+    body {
+        width: 100vh;
+    }
+
+    .header {
+        width: 100vh;
+		width: 100%;
+    }
+
+    .login {
+        font-size: 1rem;
+    }
+
+    .sell-btn {
+        font-size: 1rem;
+    }
+
+    .hero {
+        width: 100vh;
+    }
+	.foot {
+        width: 100vh;
+    }
+}
+@media (max-width: 480px){
+    
+	body {
+        width: 110vh;
+    }
+	.announcement-bar {
+		width: 109vh;
+	}
+	
+    .header {
+        width: 107vh;
+    }
+
+    .login {
+        font-size: 0.8rem;
+    }
+
+    .sell-btn {
+        font-size: 0.8rem;
+    }
+
+    .hero {
+        width: 108vh;
+    }
+
+    .categories {
+        width: 108vh;
+    }
+
+    
+
+    .foot {
+        width: 107.5vh;
+    }
+
+}
+	

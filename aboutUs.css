@@ -1,0 +1,492 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+body {
+    font-family: Arial, sans-serif;
+}
+.announcement-bar {
+    width: 100%;
+    background-color: #ff3f00;
+    color: #fffffc;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 18px;
+    font-weight: bold;
+    position: relative;
+    overflow: hidden;
+    height: 30px;
+}
+
+#announcement-text {
+    position: absolute;
+    width: 100%;
+    animation: slide-in 0.5s ease-in-out;
+    color: #fffffc;
+}
+
+/* ---------- START OF HEADER SECTION------------------- */
+.header {
+    background-color: black;
+    /* background-color: #f4f4f4; */
+    padding: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 8vh;
+    width: 100%;
+}
+/* box 1 */
+.logo {
+    height: 90%;
+    width: 15%;
+    border: none;
+    overflow: hidden;
+    display: flex;
+    justify-content: center; /* Center the logo horizontally */
+    align-items: center;
+    /* border: 1px solid red; */
+}
+
+.logo_image {
+    height: 100%;
+    width: 60%;
+    background-image: url("../other_items/logo.png");
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    border: 0.2rem solid #003580;
+    /* border: 1px solid red; */
+}
+
+.toHome {
+    height: 100%;
+    width: 35%;
+    text-decoration: none;
+    color: #ddd;
+    padding-bottom: 10px;
+    /* border: 1px solid red; */
+}
+
+.logo_image:hover {
+    border: 0.2rem solid #ffe70f;
+}
+
+.toHome:hover {
+    color: #ffe70f;
+}
+
+/* box 2 */
+.location-search {
+    height: 90%;
+    width: 45%;
+    display: flex;
+    align-items: center;
+    /* align-items: left; */
+    justify-content: space-evenly;
+    /* border: 0.05rem solid white;  */
+    /* margin-left: 0rem; */
+}
+/* .header .location1 {
+    width: 20%;
+    height: 85%;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.1rem;
+    border: 1px solid white;
+    background-color: white;
+    border-radius: 5px;
+} */
+/* .header .location-search .location1 i {
+    width: 20%;
+    height:100%;
+    text-align: center;
+    vertical-align: center;
+    font-size: 1.4rem;
+    padding: 0 0.5rem;
+    padding-top: 1rem;
+    margin-bottom: 0.04rem;
+} */
+/* .header .location-search .location1 select {
+    width: 80%;
+    height: 100%;
+    padding: 0.1rem;
+    border: none;
+    border-radius: 5px;
+   
+}
+.header .location-search .location1 select:hover {
+    border: 0.2em solid gray;
+} */
+
+.header .find-bar {
+    height: 85%;
+    width: 70%;
+    display: flex;
+    background-color: white;
+    border: 1px solid white;
+    align-items: center;
+    border-radius: 5px;
+    margin-right: 40px;
+}
+
+    .header .find-bar input[type="text"] {
+        height: 90%;
+        width: 90%;
+        padding: 0.1rem;
+        border: 1px solid white;
+        border-radius: 5px;
+    }
+
+    .header .find-bar input:hover {
+        border: rgb(128, 128, 128);
+        background-color: rgba(128, 128, 128,0.2);
+    }
+
+.search-icon {
+    height: 100%;
+    width: 10%;
+    border: none;
+    border-radius: 5px;
+    padding: 0.1rem;
+    background-color: #3478d6;
+    align-content: center;
+    /* text-align: center; */
+}
+
+    .search-icon:active {
+        background-color: #ffe70f;
+    }
+
+/* box 3 */
+.auth-buttons {
+    height: 90%;
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-right: 1rem;
+    /* border: 1px solid wheat; */
+}
+
+.login {
+    height: 85%;
+    width: 45%;
+    padding: 0.1rem 0.2rem;
+    color: white;
+    align-content: center; /* vertical align */
+    text-align: center; /* horzontal align */
+    text-decoration: none;
+    /* border: 1px solid beige; */
+}
+
+.auth-buttons .login:hover {
+    border: 0.1em solid #ffe70f;
+}
+
+/* .auth-buttons a {
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 1px solid #000;
+    border-radius: 5px;
+    background-color: #f0f0f0;
+    color: #000;
+} */
+/* .logout-btn {
+    background-color: #ff4d4d;
+    color: white;
+} */
+/* .logout{
+    display: none;
+} */
+.sell-btn {
+    height: 85%;
+    width: 45%;
+    align-content: center;
+    background-color: #ff6600;
+    padding: 0.1rem 0.2rem;
+    color: white;
+    text-decoration: none;
+    border: 1px solid black;
+    border-radius: 5px;
+    text-align: center;
+    /* font-weight: bold; */
+}
+
+.auth-buttons .sell-btn:hover {
+    background-color: #ffe70f;
+    color: #ff6600;
+}
+/* ------------------END OF HEADER SECTION--------------- */
+
+.toHome{
+    /* align-self: center; */
+    text-align: center;
+    padding-top: 35px;
+}
+    .toHome.logo {
+        text-decoration: none; /* Remove underline from link */
+        color: white; /* Text color */
+    }
+
+    .toHome h2:hover {
+        color: yellow;
+    }
+
+.upper {
+    /* align-self: center; */
+    height:35vh;
+    width:97%;
+    padding: 8px;
+    margin-top: 1.2rem;
+    margin-bottom: 1rem;
+    /* border: 3px solid #212121; */
+    /* margin-left: 6px; */
+    display: flex;
+    justify-content: space-evenly ;
+    align-items: center;
+}
+
+.title {
+    width:50%;
+    height:92%;
+    padding: 8px;
+    /* border: 1px solid black; */
+    align-content: center;
+}
+.uImg {
+    height: 92%;
+    width: 45%;
+    padding: 8px;
+    /* border:1px solid black; */
+    align-content: center;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    
+    border-radius: 5px;
+    
+}
+.uphoto {
+    height: 80%;
+    width: 100%;
+    background-image: url(../yummyatra1/aboutus.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    /* border: 1px solid black; */
+}
+
+.middle {
+    width:99%;
+    height: 45vh;
+    padding: 8px;
+    margin-top: 1.2rem;
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    /* border:1px solid red; */
+}
+
+.middle .first {
+    width: 96%;
+    height: 50%;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+    margin-top: 2rem;
+}
+
+.first .mImgFirst {
+    width: 45%;
+    height: 92%;
+    padding: 3px;
+    background-image: url(../yummyatra1/ourmission.png);
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat;
+    /* border: 1px solid blue; */
+}
+
+
+.first .middleFirstText {
+    width: 50%;
+    height: 92%;
+    padding: 3px;
+    /* border: 1px solid blue; */
+}
+
+
+.middle .second {
+    width: 96%;
+    height: 50%;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: space-between;
+}
+.second .middleSecondText {
+    width: 45%;
+    height: 92%;
+    padding: 3px;
+    /* border: 1px solid blue; */
+}
+
+.second .mImgSecond {
+    width: 45%;
+    height: 92%;
+    padding: 3px;
+    background-image: url(../yummyatra1/ourstory.png);
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat;
+    /* border: 1px solid blue; */
+}
+
+
+.lower {
+    width: 99%;
+    height: 40vh;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 2rem;   
+    /* border: 1px solid red; */
+} 
+.lower .lTitle {
+    width: 92%;
+    height: 12%;
+    /* border: 1px solid black; */
+}
+.lower .Feature-box {
+    width:92%;
+    height: 79%;
+    /* border: 1px solid black; */
+    justify-content: space-between;
+    display: flex;
+}
+.lower .Feature-box .feat {
+    width: 30.3%;
+    /* height: 90%; */
+    border: 1.2px solid #212121;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.lower .Feature-box .feat .f-common {
+    width: 93%;
+    padding: 2px;
+    height:67%;
+    border: 1px solid purple;
+    border-radius: 5px;
+}
+
+.f1{
+    background-image: url(../yummyatra1/fastdelivery.png);
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat;
+}
+.f2{
+    background-image: url(../yummyatra1/verifiedvendors.png);
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat;
+}
+.f3{
+    background-image: url(../yummyatra1/click.png);
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat;
+}
+
+.shortLowerNotes {
+    width:99%;
+    padding: 8px;
+    height: 6vh;
+    /* border: 1px solid red; */
+    margin-top: 1.2rem;
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.shortLowerNotes a{
+    text-decoration: none;
+}
+
+.foot {
+    /* height: 35vh; */
+    height: 44vh;
+    /* border: 1px solid red; */
+}
+.footer-about {
+    height: 40%;
+    justify-content: space-evenly;
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-container {
+    height: 50%;
+    /* border: 1px solid black; */
+}
+
+.footer-links{
+    /* border: 1px solid blue; */
+    padding-top: 1rem;
+    margin-top: 1.3rem;
+}
+.footer-contact {
+    height: 100%;
+    padding-top: 1rem;
+    margin-top: 1.3rem;
+    /* border: 1px solid blue; */
+}
+
+.footer-bottom {
+    height: 10%;
+}
+
+
+
+@media (max-width: 768px) {
+    /* Adjusting categories container */
+    body{
+        width: 100vh;
+    }
+    .header {
+        width:100vh;
+    }
+    .login {
+        font-size: 1rem;
+    }
+    .sell-btn {
+        font-size: 1rem;
+    }
+    .hero{
+        width: 100vh;
+    }
+    .categories {
+        flex-direction: row; 
+        justify-content: space-between; 
+        /* padding: 0.5rem; */
+        width: 100vh;
+    }
+    p{
+        font-size: 0.6rem;
+        font-weight: bold;
+        line-height: 15px;
+    }
+    .foot{
+        width: 100vh;
+    }
+
+}
